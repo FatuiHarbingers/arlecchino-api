@@ -24,7 +24,7 @@ __metadata:
     "@types/node": ^24.13.3
     "@typescript-eslint/eslint-plugin": ^5.62.0
     "@typescript-eslint/parser": ^5.62.0
-    discord-api-types: ^0.38.53
+    discord-api-types: ^0.38.62
     eslint: ^10.8.0
     husky: ^9.1.7
     lint-staged: ^17.7.0
@@ -1345,10 +1345,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"discord-api-types@npm:^0.38.53":
-  version: 0.38.53
-  resolution: "discord-api-types@npm:0.38.53"
-  checksum: 16beb806399cd7d0ac6d01e119acdbd438389f0d484b77a2f04dbd945eb9623959d2a2a8e3fddb7bb40148333a6a7a5bda079dce8335e5cbf1d7d842d990cb43
+"discord-api-types@npm:^0.38.62":
+  version: 0.38.62
+  resolution: "discord-api-types@npm:0.38.62"
+  checksum: f08a9b74c0cae114b5c232a55c3f86abf5a18acccf73dd8f1607046055a3bb770ccc86471d73fabdad30b1123877bee852a9a1cb0f5622a7ea1539f5586531f2
   languageName: node
   linkType: hard
 
