@@ -34,7 +34,7 @@
     "eslint": "^10.17.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "rimraf": "^6.1.4"
+    "rimraf": "^6.1.5"
   },
   "publishConfig": {
     "access": "public"
