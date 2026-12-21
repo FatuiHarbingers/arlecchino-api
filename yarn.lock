@@ -27,7 +27,7 @@ __metadata:
     discord-api-types: ^0.38.64
     eslint: ^10.17.0
     husky: ^9.1.7
-    lint-staged: ^17.7.0
+    lint-staged: ^17.7.1
     rimraf: ^6.1.5
     tsup: ^6.7.0
     typescript: ^4.9.5
@@ -2307,9 +2307,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lint-staged@npm:^17.7.0":
-  version: 17.7.0
-  resolution: "lint-staged@npm:17.7.0"
+"lint-staged@npm:^17.7.1":
+  version: 17.7.1
+  resolution: "lint-staged@npm:17.7.1"
   dependencies:
     picomatch: ^4.0.7
     string-argv: ^0.4.0
@@ -2320,7 +2320,7 @@ __metadata:
       optional: true
   bin:
     lint-staged: bin/lint-staged.js
-  checksum: aeb82d725cfa639aa1474c8cd1baef9623f10a48b4daebff64597ed3b6570fca0633dc28f681fc3a808514f832b9c165c448467d03ad910f5293986ba94b5e64
+  checksum: 6e3b04be97a83430e4d3127aa9a04d00bbc4ece4ac0db49c8f54d68cd135566634487741b6d03b8691758394b61868d6bf9f6c4655103a8204996beb27eb44e2
   languageName: node
   linkType: hard
 
